@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/estilos.css">
+    <title>inmobiliaria git prueba </title>
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">GIT INMOBILIAROA</div>
+            <ul class="menu">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="inicio" class="portada">
+            <h1>La casa de tus sueños</h1>
+            <p>Encuentra el hogar que siempre has imaginado con nuestra inmobiliaria.</p>
+            <button class="boton-portada" type="button">Ver propiedades</button>
+        </section>
+
+        <section id="servicios">
+            <h2>Nuestros Servicios</h2>
+            <div class="contenedor-tarjetas">
+                <div class="tarjeta">
+                    <img class="imagen-tarjeta" src="imagenes/propiedad1.jpeg" alt="Descripción de la imagen 1">
+                    <div class="info-propiedad">
+                        <p class="precio">250.000 €</p>
+                        <p class="descripcion">casa bonita con pileta</p>
+                        <button class="boton-detalle" type="button">Ver detalles</button>
+                    </div>
+                </div>
+                <div class="tarjeta">
+                    <img class="imagen-tarjeta" src="imagenes/propiedad2.jpeg" alt="Descripción de la imagen 2">
+                    <div class="info-propiedad">
+                        <p class="precio">320.000 €</p>
+                        <p class="descripcion">casa ambientada en el bosque</p>
+                        <button class="boton-detalle" type="button">Ver detalles</button>
+                    </div>
+                </div>
+                <div class="tarjeta">
+                    <img class="imagen-tarjeta" src="imagenes/propiedad3.jpeg" alt="Descripción de la imagen 3">
+                    <div class="info-propiedad">
+                        <p class="precio">410.000 €</p>
+                        <p class="descripcion">casa .</p>
+                        <button class="boton-detalle" type="button">Ver detalles</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contacto">
+            <h2>Formulario de Contacto</h2>
+            <form action="#" method="post">
+                <input type="text" id="nombre" name="nombre" placeholder="Nombre" aria-label="Nombre" required>
+                <input type="email" id="email" name="email" placeholder="Email" aria-label="Email" required>
+                <textarea id="mensaje" name="mensaje" placeholder="Mensaje" aria-label="Mensaje" required></textarea>
+                <button type="submit">Enviar</button>
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+
+</html>
